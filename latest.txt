@@ -1,3 +1,3 @@
-0.4.2
-df5eb115009a19bef8c31345116a8f47ae6e18e803369d7297b57a1b91988d22
-https://github.com/komdoru84/incheon-hakjeok-release/releases/download/v0.4.2/IncheonHakjeok.exe
+0.4.3
+cb622bc1e1f43eb018c9d383dde03907d9d5910e652aecd6fd5ed205654c4d03
+https://github.com/komdoru84/incheon-hakjeok-release/releases/download/v0.4.3/IncheonHakjeok.exe
